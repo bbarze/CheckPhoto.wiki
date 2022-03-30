@@ -6,7 +6,7 @@ For each photo in the folder considered (folder A), all the photos (if present) 
 
 For all photos with the same name the following cases can occur:
 1. The photos are IDENTICAL: then the photo from folder A is moved to the trash
-2. The photos are similar:
->> 2.1 The photo in folder A has a lower resolution than the photo in folder B: the photo with lower resolution is moved to the trash
->> 2.2 The photo in folder A has a higher resolution than the photo in folder B: the lower resolution photo is moved to the trash and the higher resolution photo is put in its place
+2. The photos are similar:<br />
+   2.1 The photo in folder A has a lower resolution than the photo in folder B: the photo with lower resolution is moved to the trash<br />
+   2.2 The photo in folder A has a higher resolution than the photo in folder B: the lower resolution photo is moved to the trash and the higher resolution photo is put in its place
 3. The two photos are not similar: no operation is performed
